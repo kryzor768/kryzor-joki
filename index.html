@@ -148,6 +148,7 @@ h1 span {
   color: var(--cyan);
   margin: 0;
   font-size: 1.5rem;
+  animation: statFade 0.8s ease;
 }
 
 .stat p {
@@ -159,7 +160,16 @@ h1 span {
   .stats {
     grid-template-columns: repeat(3, 1fr);
   }
-  }</style></head><body><header><nav class="wrap"><a class="brand" href="#home">KRYZOR<span>.</span></a><a class="btn outline" href="#pesan">Pesan sekarang</a><div class="nav-links">
+  }@keyframes statFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       }</style></head><body><header><nav class="wrap"><a class="brand" href="#home">KRYZOR<span>.</span></a><a class="btn outline" href="#pesan">Pesan sekarang</a><div class="nav-links">
   <a href="#home">Beranda</a>
   <a href="#layanan">Layanan</a>
   <a href="#testimoni">Testimoni</a>
