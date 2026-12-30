@@ -1,4 +1,4 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071827"><title>Kryzor Joki</title><style>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071827"><meta name="description" content="Kryzor Joki menyediakan layanan bantuan gameplay Blox Fruits seperti Sea Event, Leveling, Mastery, dan Material."><title>Kryzor Joki | Layanan Blox Fruits</title><link rel="icon" href="https://www.google.com/s2/favicons?domain=roblox.com&sz=64"><style>
 :root{--bg:#06131f;--panel:#0d2b40;--cyan:#74e0ff;--text:#eef8ff;--muted:#a9bfce;--line:#24506a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#12415c,transparent 32%),var(--bg);color:var(--text);font:16px/1.6 system-ui,Arial}.wrap{width:min(1000px,92%);margin:auto}header{position:sticky;top:0;background:#06131fee;border-bottom:1px solid #24506a}nav{height:65px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:950;letter-spacing:2px}.brand span,
 h1 span {
   color: var(--cyan);
@@ -136,7 +136,7 @@ h1 span {
 <div class="card"><div>🏴‍☠️</div><h3>Joki Race</h3><p>Membantu menyelesaikan quest dan progres Race V4.</p><div class="price">Hubungi admin</div><button class="btn" onclick="pilih('Joki Race')">Pesan layanan</button></div>
 <div class="card"><div>🎯</div><h3>Joki Material</h3><p>Membantu mengumpulkan material untuk kebutuhan game.</p><div class="price">Hubungi admin</div><button class="btn" onclick="pilih('Joki Material')">Pesan layanan</button></div></div><div class="notice"><b>Keamanan akun:</b> Jangan pernah memberikan password, OTP, cookie, atau akses login. Sesi bantuan dilakukan saat pemilik akun tetap mengendalikan akunnya.</div></div></section>
 <section><div class="wrap"><div class="head"><h2>Cara Pemesanan</h2><p>1. Pilih layanan · 2. Isi formulir · 3. Konfirmasi harga dan jadwal dengan admin.</p></div></div></section>
-<section id="pesan"><div class="wrap"><div class="head"><h2>Buat Pesanan</h2><p>Formulir menyiapkan pesan WhatsApp untuk admin.</p></div><form class="form" id="order"><label>Nama / username Roblox</label><input id="nama" required maxlength="40" placeholder="Username Roblox"><label>Layanan</label><select id="service"><option>Joki Sea Event</option><option>Joki Leveling</option><option>Joki Mastery</option><option>Fragment Farming</option><option>Joki Race</option><option>Joki Material</option></select><label>Target atau catatan</label><textarea id="target" rows="3" maxlength="300" placeholder="Jelaskan target bantuanmu..."></textarea><label>Discord (opsional)</label><input id="discord" maxlength="60" placeholder="Username Discord"><button class="btn full" type="submit">Kirim permintaan ke WhatsApp</button><p class="muted">Pesanan belum dikonfirmasi sampai admin menyepakati harga dan jadwal.</p></form></div></section></main><footer>© 2026 Kryzor Joki • Fan-made gaming service, tidak berafiliasi dengan Roblox atau Blox Fruits.<section id="testimoni" class="testimonials">
+<section id="pesan"><div class="wrap"><div class="head"><h2>Buat Pesanan</h2><p>Formulir menyiapkan pesan WhatsApp untuk admin.</p></div><form class="form" id="order"><label>Nama / username Roblox</label><input id="nama" required maxlength="40" placeholder="Username Roblox"><label>Layanan</label><select id="service"><option>Joki Sea Event</option><option>Joki Leveling</option><option>Joki Mastery</option><option>Fragment Farming</option><option>Joki Race</option><option>Joki Material</option></select><label>Target atau catatan</label><textarea id="target" rows="3" maxlength="300" placeholder="Jelaskan target bantuanmu..."></textarea><label>Discord (opsional)</label><input id="discord" maxlength="60" placeholder="Username Discord"><button class="btn full" type="submit">Kirim permintaan ke WhatsApp</button><p class="muted">Pesanan belum dikonfirmasi sampai admin menyepakati harga dan jadwal.</p></form></div></section></main><footer> 2026 Kryzor Joki • Fan-made gaming service, tidak berafiliasi dengan Roblox atau Blox Fruits.<section id="testimoni" class="testimonials">
   
 <section id="testimoni" class="testimonials">
   <div class="wrap">
@@ -157,5 +157,11 @@ h1 span {
   
 <footer>
   © 2026 Kryzor Joki • Fan-made gaming service, tidak berafiliasi dengan Roblox atau Blox Fruits.
+  <p>
+  Follow Kryzor:
+  <a href="https://www.tiktok.com/" target="_blank" rel="noopener">
+    TikTok
+  </a>
+  </p>
 </footer><script>// Ganti nomor ini dengan nomor WhatsApp admin, format 6281937671906, tanpa tanda + atau spasi.
 const ADMIN_WHATSAPP='6281937671906';function pilih(x){document.getElementById('service').value=x;document.getElementById('pesan').scrollIntoView({behavior:'smooth'});}document.getElementById('order').addEventListener('submit',e=>{e.preventDefault();let m=`Halo admin Kryzor! Saya ingin menanyakan layanan Blox Fruits.\nNama/username: ${nama.value.trim()}\nLayanan: ${service.value}\nTarget: ${target.value.trim()||'-'}\nDiscord: ${discord.value.trim()||'-'}\nMohon info harga dan jadwal. Saya tidak akan membagikan password atau OTP.`;window.open('https://wa.me/'+ADMIN_WHATSAPP+'?text='+encodeURIComponent(m),'_blank')});</script></body></html>
