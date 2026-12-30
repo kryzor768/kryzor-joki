@@ -143,6 +143,15 @@ h1 span {
   padding: 12px;
   text-align: center;
 }
+.stat {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(38,196,237,0.25);
+  border-color: var(--cyan);
+}
 
 .stat h3 {
   color: var(--cyan);
