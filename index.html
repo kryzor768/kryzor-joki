@@ -129,14 +129,57 @@ h1 span {
 
 .nav-links a:hover {
   color: #38bdf8;
-}</style></head><body><header><nav class="wrap"><a class="brand" href="#home">KRYZOR<span>.</span></a><a class="btn outline" href="#pesan">Pesan sekarang</a><div class="nav-links">
+}.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: #0d2b40;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat h3 {
+  color: var(--cyan);
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.stat p {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+}
+
+@media(max-width:700px) {
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  }</style></head><body><header><nav class="wrap"><a class="brand" href="#home">KRYZOR<span>.</span></a><a class="btn outline" href="#pesan">Pesan sekarang</a><div class="nav-links">
   <a href="#home">Beranda</a>
   <a href="#layanan">Layanan</a>
   <a href="#testimoni">Testimoni</a>
   <a href="#pesan">Pesan</a>
 </div></nav></header><main><div class="wrap hero" id="home"><div><span class="tag">BLOX FRUITS • GAMING SERVICE</span><h1>LEVEL UP<br><span>YOUR GAME.</span></h1><p>Teman bantuan gameplay untuk target Blox Fruits kamu. Pilih layanan, jelaskan target, lalu konfirmasi harga dan jadwal bersama admin.</p><a class="btn" href="#layanan">Lihat layanan & harga</a><a class="btn outline" href="https://www.tiktok.com/@reign.820" target="_blank" rel="noopener">
   Follow TikTok
-</a></div><div class="orb">K</div></div>
+</a></div><div class="orb">K</div><div class="stats">
+  <div class="stat">
+    <h3>6</h3>
+    <p>Layanan tersedia</p>
+  </div>
+  <div class="stat">
+    <h3>24/7</h3>
+    <p>Hubungi admin</p>
+  </div>
+  <div class="stat">
+    <h3>100%</h3>
+    <p>Konfirmasi pesanan</p>
+  </div>
+</div></div>
 <section id="layanan"><div class="wrap"><div class="head"><h2>Layanan & Harga</h2><p>Harga dikonfirmasi admin sebelum sesi dimulai.</p></div><div class="grid">
 <div class="card"><div>🌊</div><h3>Joki Sea Event</h3><p>Membantu menyelesaikan target Sea Event.</p><div class="price">Hubungi admin</div><button class="btn" onclick="pilih('Joki Sea Event')">Pesan layanan</button></div>
 <div class="card"><div>⚔️</div><h3>Joki Level</h3><p>Membantu mencapai target level Blox Fruits.</p><div class="price">Hubungi admin</div><button class="btn" onclick="pilih('Joki Leveling')">Pesan layanan</button></div>
