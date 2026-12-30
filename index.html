@@ -1,5 +1,9 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071827"><title>Kryzor Joki</title><style>
-:root{--bg:#06131f;--panel:#0d2b40;--cyan:#74e0ff;--text:#eef8ff;--muted:#a9bfce;--line:#24506a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#12415c,transparent 32%),var(--bg);color:var(--text);font:16px/1.6 system-ui,Arial}.wrap{width:min(1000px,92%);margin:auto}header{position:sticky;top:0;background:#06131fee;border-bottom:1px solid #24506a}nav{height:65px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:950;letter-spacing:2px}.brand span,h1 span{color:var(--cyan)}a{color:inherit;text-decoration:none}.btn{display:inline-block;border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(135deg,#168dca,#26c4ed);color:#031522;font-weight:800;cursor:pointer}.btn {
+:root{--bg:#06131f;--panel:#0d2b40;--cyan:#74e0ff;--text:#eef8ff;--muted:#a9bfce;--line:#24506a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#12415c,transparent 32%),var(--bg);color:var(--text);font:16px/1.6 system-ui,Arial}.wrap{width:min(1000px,92%);margin:auto}header{position:sticky;top:0;background:#06131fee;border-bottom:1px solid #24506a}nav{height:65px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:950;letter-spacing:2px}.brand span,
+h1 span {
+  color: var(--cyan);
+  text-shadow: 0 0 18px rgba(116,224,255,0.5);
+}a{color:inherit;text-decoration:none}.btn{display:inline-block;border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(135deg,#168dca,#26c4ed);color:#031522;font-weight:800;cursor:pointer}.btn {
   transition: transform 0.2s ease, filter 0.2s ease;
 }
 
@@ -29,7 +33,14 @@
   text-transform: uppercase;
   font-weight: 800;
   text-shadow: 0 0 12px rgba(116,224,255,0.4);
-}h1{font-size:clamp(2.7rem,7vw,5rem);line-height:1;margin:15px 0}.muted,p{color:var(--muted)}.orb{height:270px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,#10415d,#081a2a);display:grid;place-items:center;font-size:6rem;font-weight:1000;color:var(--cyan);text-shadow:0 0 40px #27b9ef}.orb {
+}h1 {
+  font-size: clamp(2.7rem,7vw,5rem);
+  line-height: 1;
+  margin: 15px 0;
+  font-weight: 950;
+  letter-spacing: -2px;
+  text-shadow: 0 0 25px rgba(116,224,255,0.15);
+}.muted,p{color:var(--muted)}.orb{height:270px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,#10415d,#081a2a);display:grid;place-items:center;font-size:6rem;font-weight:1000;color:var(--cyan);text-shadow:0 0 40px #27b9ef}.orb {
   box-shadow:
     0 0 20px rgba(39,185,239,0.25),
     0 0 45px rgba(39,185,239,0.15);
@@ -62,6 +73,7 @@
 .card:hover {
   transform: translateY(-5px);
   border-color: var(--cyan);
+  box-shadow: 0 0 20px rgba(38,196,237,0.2);
 }.testimonial-card {
   max-width: 500px;
   margin: auto;
@@ -134,7 +146,10 @@
     <p>Belum ada testimoni.</p>
     <span class="price">Kryzor Joki</span>
   </div>
-  </div>
-</section></footer>
+    </div>
+</section>
+<footer>
+  © 2026 Kryzor Joki • Fan-made gaming service, tidak berafiliasi dengan Roblox atau Blox Fruits.
+</footer>
 <script>// Ganti nomor ini dengan nomor WhatsApp admin, format 6281937671906, tanpa tanda + atau spasi.
 const ADMIN_WHATSAPP='6281937671906';function pilih(x){document.getElementById('service').value=x;document.getElementById('pesan').scrollIntoView({behavior:'smooth'});}document.getElementById('order').addEventListener('submit',e=>{e.preventDefault();let m=`Halo admin Kryzor! Saya ingin menanyakan layanan Blox Fruits.\nNama/username: ${nama.value.trim()}\nLayanan: ${service.value}\nTarget: ${target.value.trim()||'-'}\nDiscord: ${discord.value.trim()||'-'}\nMohon info harga dan jadwal. Saya tidak akan membagikan password atau OTP.`;window.open('https://wa.me/'+ADMIN_WHATSAPP+'?text='+encodeURIComponent(m),'_blank')});</script></body></html>
